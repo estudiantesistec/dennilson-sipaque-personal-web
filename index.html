@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio | Dennilson Sipaque</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: #0f172a;
+        color: #f1f5f9;
+    }
+
+    /* NAVBAR */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        background: #020617;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav h1 {
+        color: #38bdf8;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+    }
+
+    nav ul li {
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    nav ul li:hover {
+        color: #38bdf8;
+    }
+
+    /* HERO */
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        color: #94a3b8;
+    }
+
+    /* SECCIONES */
+    section {
+        padding: 50px 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 1.8rem;
+        color: #38bdf8;
+    }
+
+    /* TARJETAS */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #1e293b;
+        padding: 20px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        background: #334155;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #38bdf8;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+        margin-top: 40px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+        nav ul {
+            display: none;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Dennilson</h1>
+    <ul>
+        <li onclick="scrollToSection('about')">Sobre mí</li>
+        <li onclick="scrollToSection('skills')">Habilidades</li>
+        <li onclick="scrollToSection('projects')">Proyectos</li>
+        <li onclick="scrollToSection('contact')">Contacto</li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h2>Dennilson Estuardo Sipaque Vail</h2>
+    <p>Abogado | Desarrollador Web | Diseñador Gráfico</p>
+</div>
+
+<!-- SOBRE MI -->
+<section id="about">
+    <h2 class="title">Sobre mí</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Soy un profesional multidisciplinario originario de Génova, Quetzaltenango, con más de 4 años de experiencia en el ámbito legal, tecnológico y creativo. Me especializo en el desarrollo web moderno, diseño gráfico y soluciones digitales innovadoras. 
+        <br><br>
+        A lo largo de mi trayectoria he colaborado con diversas empresas, aportando soluciones eficientes y creativas. Mi enfoque combina la lógica del derecho con la innovación tecnológica, permitiéndome crear proyectos únicos y funcionales.
+    </p>
+</section>
+
+<!-- MISION -->
+<section>
+    <h2 class="title">Misión</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Brindar soluciones integrales que combinen tecnología, creatividad y conocimiento legal, ayudando a personas y empresas a desarrollarse en un entorno digital moderno, seguro y eficiente.
+    </p>
+</section>
+
+<!-- HABILIDADES -->
+<section id="skills">
+    <h2 class="title">Habilidades</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Desarrollo Web</h3>
+            <p>Creación de sitios modernos, responsivos y optimizados para múltiples dispositivos utilizando tecnologías actuales.</p>
+        </div>
+
+        <div class="card">
+            <h3>Diseño Gráfico</h3>
+            <p>Diseño de interfaces, branding y contenido visual atractivo enfocado en la experiencia del usuario.</p>
+        </div>
+
+        <div class="card">
+            <h3>Programación Scratch</h3>
+            <p>Desarrollo de proyectos educativos y creativos mediante programación visual.</p>
+        </div>
+
+        <div class="card">
+            <h3>Conocimientos Informáticos</h3>
+            <p>Manejo de sistemas, herramientas digitales, mantenimiento básico y soporte tecnológico.</p>
+        </div>
+
+        <div class="card">
+            <h3>Asesoría Legal</h3>
+            <p>Aplicación del conocimiento jurídico para resolver problemas legales con enfoque profesional.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="projects">
+    <h2 class="title">Proyectos</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Plataforma Web Empresarial</h3>
+            <p>Desarrollo de un sistema web completo para gestión empresarial con enfoque moderno.</p>
+        </div>
+
+        <div class="card">
+            <h3>Portafolio Profesional</h3>
+            <p>Diseño de portafolios digitales personalizados para profesionales independientes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sistema Educativo Scratch</h3>
+            <p>Creación de herramientas interactivas para enseñanza mediante programación visual.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contact">
+    <h2 class="title">Contacto</h2>
+    <p style="text-align:center;">
+        📍 Génova, Quetzaltenango<br>
+        📧 dennilson@email.com<br>
+        📱 +502 0000 0000
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Dennilson Sipaque | Portafolio Profesional</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: 'smooth'
+    });
+}
+</script>
+
+</body>
+</html>
